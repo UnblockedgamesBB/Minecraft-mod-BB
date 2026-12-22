@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "AI Physics - Behavior Pack",
+    "description": "A lightweight foundation for a scientifically inspired Minecraft Bedrock physics and civilization simulation.",
+    "uuid": "6d7b7b12-5b8c-4a92-9b3a-4c9d6d2e7f10",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 26, 50]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "e2b4c9a1-8d63-4f07-a5b2-1c6e9f3d8a40",
+      "version": [0, 1, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "a9f3d2c7-6b14-48e5-91c0-7d2a4e8f5b63",
+      "version": [0, 1, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.10.0"
+    }
+  ]
+}
